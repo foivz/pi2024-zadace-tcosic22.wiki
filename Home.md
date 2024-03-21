@@ -62,6 +62,10 @@ Očekivane funkcije budućeg softverskog rješenja:
 * _Analiza vremena pripreme narudžbi_- Gledajući ukupno vrijeme potrebno za pripremu svake narudžbe, pronalaze se jela koja zahtijevaju previše vremena za pripremu i potencijalno se moraju maknuti iz ponude.
 * _Izvještavanje o narudžbama_- Na temelju analize popularnosti i vremena pripreme jela, zaposlenici mogu kreirati izvještaj za jela u određenom danu, tjednu i mjesecu. Izvještaj se predaje voditelju menze koji na temelju rezultata može odlučiti o budućoj ponudi jela.
 
+### 2.3 Karakteristike korisnika
+Glavni korisnici koji će koristiti softversko rješenje su studenti i zaposlenici studentskog restorana. Ovisno o njihovoj ulozi, korisnici će imati različita prava i skup funkcija unutar aplikacije. Studenti će se moći prijaviti pomoću svojih podataka sa X-ice ili JMBAG-a i kreirane lozinke. Biti će im omogućene funkcije naručivanja jela sa dnevnog menija, praćenje statusa narudžbe te ostavljanje povratne informacije. Evidencije narudžbi i recenzije studenata biti će vidljive samo zaposlenicima koji će se prijavljivati u sustav preko vlastite lozinke. Zaposlenici će također moći kreirati dnevne menije te izvještaje o narudžbama za određeni dan, tjedan ili mjesec.
+
+Studenti su dovoljno tehnički pismeni kako bi mogli koristiti aplikaciju, a zaposlenicima je potrebno nešto obuke prije korištenja aplikacije kako bi se upoznali sa sustavom za evidentiranje i kreiranje izvještaja.
 
 
 
