@@ -12,12 +12,56 @@ Struktura dokumenta se temelji na predlošku danom od strane nastavnika na koleg
 ### 1.2 Opseg
 Problemska domena pokriva područje rada studentskog restorana. Uvodi se novo softversko rješenje koje bi trebalo olakšati rad trenutnog sustava i pomoći pri poboljšanju usluge. Služi kao potpora već postojećem sustavu naručivanja u studentskom restoranu tako što nudi nova poboljšanja studentima i zaposlenicima. Uz trenutnu mogućnost naručivanja jela uživo u studentskom restoranu preko studentske X-ice, softversko rješenje uvodi novi način naručivanja jela pomoću aplikacije. Studenti će se moći prijaviti u aplikaciju pomoću X-ice ili JMBAG-a te će moći naručiti jelo po želji bez dodatnog čekanja na red u studentskom restoranu. Time bi se trebale smanjiti potencijalne gužve u studentskom restoranu, a uz to će se moći evidentirati narudžba i njen trenutni status.
 
+Status narudžbe | Opis
+-|-
+Narudžba zadana | zaprimljen zahtjev za narudžbu
+U obradi | narudžba je u tijeku pripreme
+Jelo pripremljeno | narudžba je završena
+Posluženo | narudžba je preuzeta od strane studenta
+
+_Tablica 1. Mogući statusi narudžbe_
+
 Uz potporu pri naručivanju, softver će dodati novu uslugu recenziranja jela od strane studenata. Svaki student će nakon konzumiranja jela dobiti mogućnost da ostavi recenziju za to jelo na skali od 1 do 5 što uključuje njegovo zadovoljstvo sa okusom i količinom hrane te po želji dodatan komentar. Time će se dati do znanja zaposlenicima koja jela su poželjnija od drugih, a studenti, koji su ostavili povratnu informaciju, biti će nagrađeni kuponima.
 
 Kroz aplikaciju će se moći pratiti i vrijeme pripreme svake narudžbe što će dati do znanja zaposlenicima koja jela zahtijevaju možda previše vremena za pripremu te time usporavaju protok narudžbi. Dok će se preko studentskih recenzija moći vidjeti koja jela su najpopularnija u određenom danu, tjednu ili mjesecu. Sve to će utjecati na izbor jela za izradu budućih menija tj. koja jela će biti najpoželjnija i stvarati najmanje zastoja prilikom naručivanja.
+
+Poredak | Stavke menija  
+-|-
+1.|Juha
+2.|Glavno jelo
+3.|Prilog
+4.|Desert
+
+_Tablica 2. Stavke potrebne za kreiranje dnevnog menija_
 
 ### 1.3 Definicije, akronimi i skraćenice
 * **studentska X-ica**- službeni dokument kojeg posjeduje svaki redovni student preko kojeg je evidentiran u sustav za praćenje studenata te mu omogućuje hranjene u studentskom restoranu po nižoj cijeni
 * **JMBAG**- skraćeno od Jedinstveni Matični Broj Akademskog Građana, dodjeljuje se pri upisu u visokoobrazovnu ustanovu
 * **SCVZ**- skraćeno od Studentski centar Varaždin
+
+### 1.4 Reference
+1. Korisnički zahtjevi za Sustav za praćenje narudžbi u studentskom restoranu
+2. Specifikacija softverskih zahtjeva – Predložak
+3. Smjernice za pisanje zahtjeva
+
+### 1.5 Struktura dokumenta
+(dodaj na kraju)
+
+## 2. Općeniti opis
+### 2.1 Perspektiva proizvoda
+### 2.2 Funkcije proizvoda
+Očekivane funkcije budućeg softverskog rješenja:
+* _Prijava studenta u aplikaciju_- Studenti se prijavljuju u aplikaciju pomoću X-ice ili svog JMBAG-a i korisničke lozinke.
+* _Naručivanje jela preko aplikacije_- Studenti prijavljeni u aplikaciju mogu naručiti jedan od menija definiranih za taj dan.
+* _Praćenje statusa narudžbe_- Nakon što naruči jelo preko aplikacije, student može pratiti status njegovog izvršavanja, od samog zaprimanja zahtjeva pa do završetka narudžbe. Prilikom promjene statusa narudžbe, bilježi se trenutno vrijeme kako bi se na kraju dobilo ukupno vrijeme potrebno za pripremu i izvršenje narudžbe.
+* _Recenziranje naručenih jela_- Svaki student ima pravo jednom recenzirati naručeni meni davanjem ocjene od 1 do 5 te dodatnog komentara u svrhu poboljšanja usluge i ponude hrane
+* _Korištenje kupona_- Student koji ostavi recenziju za nagradu dobiva kupon koji može koristiti prilikom naručivanja kako bi umanjio cijenu narudžbe
+* _Evidencija studentskih narudžbi_- Svaka narudžba studenta mora biti evidentirana bez obzira radi li se o narudžbi preko aplikacije ili uživo na blagajni. Evidencija sadrži broj X-ice studenta, datum i vrijeme, naručeni meni, cijenu narudžbe, popust (ako se koristi kupon).
+* _Kreiranje dnevnog menija_- Zaposlenici za svaki dan u tjednu kreiraju 3 različita menija od kojih svaki mora imati određene stavke kako bi bio valjan: juhu, glavno jelo, prilog i desert.
+* _Analiza recenzija studenata_- Na kraju dana, tjedna ili mjeseca, uzimaju se u obzir sve recenzije studenata te se prema tome rangiraju sva jela i pronalazi se najpopularnije među njima. 
+* _Analiza vremena pripreme narudžbi_- Gledajući ukupno vrijeme potrebno za pripremu svake narudžbe, pronalaze se jela koja zahtijevaju previše vremena za pripremu i potencijalno se moraju maknuti iz ponude.
+* _Izvještavanje o narudžbama_- Na temelju analize popularnosti i vremena pripreme jela, zaposlenici mogu kreirati izvještaj za jela u određenom danu, tjednu i mjesecu. Izvještaj se predaje voditelju menze koji na temelju rezultata može odlučiti o budućoj ponudi jela.
+
+
+
 
