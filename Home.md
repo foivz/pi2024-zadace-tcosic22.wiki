@@ -101,21 +101,13 @@ Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
 Identifikator|FZ-3
 -|-
-Zahtjev|Sustav će omogućiti zaposlenicima kreiranje menija
-Obrazloženje|Zaposlenicima je omogućeno kreiranje dnevnih menija iz jela koja su prethodno dodali u sustav. Meni se kreira na način da se za svaku stavku menija odabere jelo prikladne kategorije tako što se unosi redni broj jela koji služi kao identifikator. Novokreirani meni će se zabilježiti u sustavu kako bi se mogao nastaviti koristiti veći broj puta. Po potrebi, meni se može obrisati iz sustava ako ne zadovoljava određene uvjete.
-Način provjere|Prilikom izrade novog menija, zaposlenik ne smije unijeti isto jelo više puta, niti unijeti jelo pod krivo kategoriju. Zaposlenik također može unijeti samo ona jela koja su već prethodno zabilježena u sustavu. U slučaju neispravnog menija, neće ga moći kreirati i biti će mu javljena poruka pogreške. 
+Zahtjev|Sustav će omogućiti zaposlenicima definiranje dnevnog kataloga
+Obrazloženje|Zaposlenici će moći kreirati dnevni katalog za određeni dan tako što odaberu potrebne stavke za 3 različita menija. Potrebno je odabrati datum na koji se odnosi katalog i nakon toga zaposlenici će moći pristupiti prozoru za dodavanje menija. Za svaku kategoriju biti će im ponuđene moguće stavke koje mogu unijeti u meni. 
+Način provjere|Pri kreiranju menija, potrebno je zadovoljiti sve 4 stavke menija, bez ponavljanja. Ako meni nije ispravno postavljen, neće se moći kreirati. Katalog se može uređivati do datuma kada katalog bude primijenjen, a nakon toga se više neće moći uređivati.
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
 Identifikator|FZ-4
--|-
-Zahtjev|Sustav će omogućiti zaposlenicima definiranje dnevnog kataloga
-Obrazloženje|Zaposlenici će moći kreirati dnevni katalog za određeni dan tako što odaberu 3 menija iz sustava.
-Način provjere|Pri kreiranju dnevnog kataloga, nije dozvoljeno ponavljanje menija niti kreiranje kataloga koji se sastoji od manje od 3 menija. Nakon što je uspješno kreiran dnevni katalog za određeni dan, on se neće moći mijenjati u narednih 24 sata.
-Prioritet [1-5]|1
-Izvor|Nastavnici na kolegiju Programsko inženjerstvo
-
-Identifikator|FZ-5
 -|-
 Zahtjev|Sustav će omogućiti studentima naručivanje jela _a la carte_ preko aplikacije
 Obrazloženje|U svrhu stvaranja manje gužve u restoranu, prijavljeni studenti u sustavu mogu podnijeti narudžbu. Studenti će moći odabrati između 3 menija definiranih u dnevnom katalogu.
@@ -123,7 +115,7 @@ Način provjere|Odabirom jednog od menija, narudžba postaje validna i student �
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
-Identifikator|FZ-6
+Identifikator|FZ-5
 -|-
 Zahtjev|Sustav će omogućiti studentima praćenje statusa narudžbe
 Obrazloženje|Kako bi studenti znali kada treba preuzeti narudžbu, biti će omogućeno praćenje statusa narudžbe, od potvrde, pa do same isporuke. Narudžba prolazi kroz četiri statusa koji se odnose na razinu njene završenosti. Studenti će moći uživo pratiti status narudžbe te će biti obaviješteni porukom u sustavu kada se promjeni status njihove narudžbe. Nakon što studenti preuzmu narudžbu, status narudžbe se više neće mijenjati i zatvorit će se prozor za praćenje narudžbe.
@@ -131,7 +123,7 @@ Način provjere|Ukoliko je trenutni status narudžbe pogrešan, studenti će bit
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
-Identifikator|FZ-7
+Identifikator|FZ-6
 -|-
 Zahtjev|Sustav će omogućiti zaposlenicima da promjene status narudžbe
 Obrazloženje|Zbog toga što promjena statusa narudžbe neće biti automatska, potrebno je omogućiti zaposlenicima da imaju uvid nad pristiglim narudžbama te im mijenjaju statuse po potrebi. Narudžba će netom nakon što ju student potvrdi biti automatski stavljena u status _"Narudžba zadana"_. Kada zahtjev za narudžbu stigne do zaposlenika, on će je moći potvrditi tako što će status narudžbe promijeniti u _"U obradi"_. Kada je narudžba spremna, zaposlenik sa svoje strane aplikacije potvrđuje završenost narudžbe i status se mijenja u _"Jelo pripremljeno"_. Nakon što student preuzme i plati narudžbu, status postaje _"Posluženo"_ i narudžba se može evidentirati.
@@ -139,7 +131,7 @@ Način provjere| U slučaju da zaposlenik odabere krivi status, postoji mogućno
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
-Identifikator|FZ-8
+Identifikator|FZ-7
 -|-
 Zahtjev|Sustav će omogućiti praćenje vremena potrebnog za pripremu narudžbe
 Obrazloženje|U svrhu sakupljanja podataka o duljini pripreme pojedinih narudžbi, sustav će omogućiti praćenje trenutnog vremena koje će biti zabilježeno svaki puta kada se promjeni status narudžbe. Uzimajući u obzir vrijeme kada je narudžba promijenila status u _"U obradi"_ te vrijeme kada je dospjela u status _"Posluženo_, automatski će se izračunati razlika tih dvaju vremena kako bi se dobilo ukupno vrijeme pripreme narudžbe. Izračunato ukupno vrijeme će se zabilježiti u sustavu u svrhu kasnijeg izvještavanja podataka.
@@ -147,7 +139,7 @@ Način provjere|Izračunato vrijeme mora biti izneseno precizno u minutama i sek
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
-Identifikator|FZ-9
+Identifikator|FZ-8
 -|-
 Zahtjev|Sustav će omogućiti evidentiranje narudžbe netom nakon što je izvršena
 Obrazloženje|Bilo da se radi o narudžbi preko aplikacije MyMenu ili klasične narudžbe na blagajni studentskog restorana, potrebno je voditi evidenciju o svim izvršenim narudžbama. Evidencija sadrži broj studentske X-ice, datum i vrijeme narudžbe, naručeni meni, popust (ako je korišten kupon) te konačnu cijenu koju je student platio. Narudžba će se automatski evidentirati u sustavu i biti će vidljiva u "Evidencije narudžbi"
@@ -155,7 +147,7 @@ Način provjere|Ako se radi o narudžbi preko aplikacije, evidentirati se može 
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
-Identifikator|FZ-10
+Identifikator|FZ-9
 -|-
 Zahtjev|Sustav će omogućiti recenziranje narudžbe od strane studenata
 Obrazloženje|U svrhu prikupljanja podataka o poželjnosti određenih menija sa dnevnog kataloga, sustav će omogućiti prijavljenim studentima da ostave recenziju za meni koji su naručili. Recenziju ostavljaju na za to predviđenom mjestu unutar aplikacije gdje će se nalaziti popis narudžbi za koje mogu dati recenziju. Recenzija se sastoji od 2 obavezna dijela koja uključuju davanje ocjene od 1 do 5 za okus i količinu hrane, a osim toga postoji i opcionalan dio gdje studenti mogu ostaviti komentar vezan uz samo jelo ili uslugu. Ispunjena recenzija će se pohraniti u sustavu zajedno sa ostalim recenzijama koje će biti vidljive samo zaposlenicima.
@@ -163,7 +155,7 @@ Način provjere|Student ne može predati recenziju do kad nije ispunio oba obave
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
-Identifikator|FZ-11
+Identifikator|FZ-10
 -|-
 Zahtjev|Sustav će omogućiti dodjeljivanje bodova studentima nakon davanja recenzije
 Obrazloženje|Kao poticaj studentima za ostavljanje recenzija, svaki student koji preda recenziju biti će nagrađen dodatnim bodovima. Svaka recenzija studentu donosi 100 bodova. Studenti će status svojih bodova moći pratiti u dijelu aplikacije "Dodatni bodovi" gdje mogu vidjeti trenutni broj bodova koji su osvojili.
@@ -171,7 +163,7 @@ Način provjere|Studenti će dobiti bodove samo ako predaju do kraja ispunjenu r
 Prioritet [1-5]|2
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
-Identifikator|FZ-12
+Identifikator|FZ-11
 -|-
 Zahtjev|Sustav će omogućiti pretvaranje dodijeljenih bodova u kupone za popust
 Obrazloženje|Studenti u bilo kojem trenutku mogu pratiti stanje njihovih dodatnih bodova, a u istom prozoru mogu odabrati opciju pretvorbe bodova kupon za popust. Pretvorba funkcionira na način da se odabere broj bodova koji se želi iskoristiti i kreirati će se privremeni kupon. Vrijednost kupona će biti jednaka broju bodova podijeljenih sa 100 pa će tako npr. 300 bodova rezultirati kuponom vrijednim 3 eura. Nakon što student iskoristi bodove za kreiranje kupona, broj njegovih bodova će se smanjiti te će mu biti dodijeljen kupon u obliku šifre kojeg će moći koristiti za plaćanje buduće narudžbe. Student može kreirati više kupona toliko dugo dok ima dovoljno bodova za kreiranje. Svi kreirani kuponi nalaziti će se odmah kraj trenutne količine bodova koje student posjeduje.
@@ -179,7 +171,7 @@ Način provjere|Ako student pokuša unijeti veći broj bodova nego što posjeduj
 Prioritet [1-5]|2
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
-Identifikator|FZ-13
+Identifikator|FZ-12
 -|-
 Zahtjev|Sustav će omogućiti korištenje kupona za smanjenje cijene narudžbe
 Obrazloženje|Prilikom naručivanja, studentima će biti omogućeno da iskoriste kupone koje su kreirali uz pomoć dodatnih bodova. Za narudžbe rađene preko aplikacije, studentima će prilikom naručivanja biti otvorena dodatna opcija za iskorištavanje kupona za plaćanje. Kupon se iskorištava tako da se odabere među ponuđenim kuponima koje student posjeduje. Kupon će se izbrisati iz sustava nakon što se narudžba izvrši do kraja i evidentira. Na sličan način funkcionira i naručivanje preko blagajne u studentskom restoranu, samo što će student morati unaprijed obavijestiti zaposlenika da želi koristiti kupon pri plaćanju te mu pokazati šifru kupona.
@@ -187,7 +179,7 @@ Način provjere|Student smije iskoristiti samo 1 kupon po narudžbi. Pravilno ko
 Prioritet [1-5]|2
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
-Identifikator|FZ-14
+Identifikator|FZ-13
 -|-
 Zahtjev|Sustav će omogućiti prikaz popularnosti jela za određen dan, tjedan ili mjesec
 Obrazloženje|U svrhu kreiranja izvještaja o popularnosti jela, zaposlenicima će biti omogućen pregled svih menija za određeni vremenski period te pripadni broj recenzija vezanih uz taj meni. Zaposlenik će moći odabrati koji vremenski raspon želi pregledati pa tako ima 3 opcije na odabir: dnevni pregled, tjedni pregled i mjesečni pregled jela. Kod sve 3 opcije jela će biti popisana na način da se na vrhu nalazi jelo sa najvećom ukupnom ocjenom gledajući sve pristigle recenzije unutar tog vremenskog perioda. Popis će se automatski ažurirati sa svakom novom recenzijom do kad ne završi određeni vremenski period.
@@ -195,7 +187,7 @@ Način provjere|Na popisu se moraju nalaziti samo ona jela koja su bila dodana u
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
-Identifikator|FZ-15
+Identifikator|FZ-14
 -|-
 Zahtjev|Sustav će omogućiti prikaz vremena pripreme jela 
 Obrazloženje|Uz već spomenuti prikaz popularnosti jela, sustav će omogućiti zaposlenicima uvid u vremena pripreme za pojedini meni. Na tom popisu će se nalaziti samo narudžbe rađene preko aplikacije jer se za narudžbe uživo ne prati vrijeme pripreme. Na popisu će se nalaziti sva jela trenutno evidentirana u sustavu i rangirana prema vremenima pripreme. Uz svako jelo biti će navedeno prosječno vrijeme pripreme te rang u odnosu na ostala jela. Popis će se ažurirati sa svakom novom evidentiranom narudžbom i neće imati neki ograničeni vremenski period.
@@ -203,7 +195,7 @@ Način provjere|Na popisu se smiju nalaziti samo ona jela koja su već prethodno
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
-Identifikator|FZ-16
+Identifikator|FZ-15
 -|-
 Zahtjev|Sustav će omogućiti preuzimanje izvještaja o jelima za određen dan, tjedan ili mjesec
 Obrazloženje|Kako bi se o statistici vezanoj uz jela u katalogu studentskog restorana obavijestio voditelj menze, zaposlenicima će biti omogućeno kreiranje izvještaja za određeni vremenski period. Na sličan način kao i kod pregleda popularnosti jela, biti će na odabir ponuđene 3 opcije: dnevni izvještaj, tjedni izvještaj i mjesečni izvještaj. Svaki od izvještaja prikazuje: najpopularnije jelo za određeni vremenski period, popis jela čija je ukupna prosječna ocjena ispod 3.5 (ako takva postoje) te jela koja su zahtijevala nešto dulje vrijeme pripreme od ostalih. Jednostavnim klikom na "Preuzmi", zaposlenik može preuzeti jedan od 3 ponuđena izvještaja koji se automatski generiraju s obzirom na prikladne popise popularnosti i vremena pripreme.
@@ -215,22 +207,21 @@ Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 U inicijalnoj verziji softvera biti će realizirani samo zahtjevi sa najvećim prioritetom. Oni glase:
 * **FZ-1** - Sustav će omogućiti pristup samo autentificiranim korisnicima
 * **FZ-2** - Sustav će omogućiti zaposlenicima unošenje novih stavki za katalog jela
-* **FZ-3** - Sustav će omogućiti zaposlenicima kreiranje menija
-* **FZ-4** - Sustav će omogućiti zaposlenicima definiranje dnevnog kataloga
-* **FZ-5** - Sustav će omogućiti studentima naručivanje jela _a la carte_ preko aplikacije
-* **FZ-6** - Sustav će omogućiti studentima praćenje statusa narudžbe
-* **FZ-7** - Sustav će omogućiti zaposlenicima da promjene status narudžbe
-* **FZ-8** - Sustav će omogućiti praćenje vremena potrebnog za pripremu narudžbe
-* **FZ-9** - Sustav će omogućiti evidentiranje narudžbe netom nakon što je izvršena
-* **FZ-10** - Sustav će omogućiti recenziranje narudžbe od strane studenata
-* **FZ-14** - Sustav će omogućiti prikaz popularnosti jela za određen dan, tjedan ili mjesec
-* **FZ-15** - Sustav će omogućiti prikaz vremena pripreme jela 
-* **FZ-16** - Sustav će omogućiti preuzimanje izvještaja o jelima za određen dan, tjedan ili mjesec
+* **FZ-3** - Sustav će omogućiti zaposlenicima definiranje dnevnog kataloga
+* **FZ-4** - Sustav će omogućiti studentima naručivanje jela _a la carte_ preko aplikacije
+* **FZ-5** - Sustav će omogućiti studentima praćenje statusa narudžbe
+* **FZ-6** - Sustav će omogućiti zaposlenicima da promjene status narudžbe
+* **FZ-7** - Sustav će omogućiti praćenje vremena potrebnog za pripremu narudžbe
+* **FZ-8** - Sustav će omogućiti evidentiranje narudžbe netom nakon što je izvršena
+* **FZ-9** - Sustav će omogućiti recenziranje narudžbe od strane studenata
+* **FZ-13** - Sustav će omogućiti prikaz popularnosti jela za određen dan, tjedan ili mjesec
+* **FZ-14** - Sustav će omogućiti prikaz vremena pripreme jela 
+* **FZ-15** - Sustav će omogućiti preuzimanje izvještaja o jelima za određen dan, tjedan ili mjesec
 
 U narednim verzijama realizirati će se zahtjevi manjeg prioriteta:
-* **FZ-11** - Sustav će omogućiti dodjeljivanje bodova studentima nakon davanja recenzije
-* **FZ-12** - Sustav će omogućiti pretvaranje dodijeljenih bodova u kupone za popust
-* **FZ-13** - Sustav će omogućiti korištenje kupona za smanjenje cijene narudžbe
+* **FZ-10** - Sustav će omogućiti dodjeljivanje bodova studentima nakon davanja recenzije
+* **FZ-11** - Sustav će omogućiti pretvaranje dodijeljenih bodova u kupone za popust
+* **FZ-12** - Sustav će omogućiti korištenje kupona za smanjenje cijene narudžbe
 
 ## 4. NEFUNKCIONALNI ZAHTJEVI
 ### 4.1 Izgled softvera
@@ -244,6 +235,7 @@ Nema identificiranih zahtjeva vezanih uz upotrebljivost softvera
 * **NFZ-3** - Sustav će moći istovremeno koristiti veći broj korisnika
 
 ### 4.4 Izvođenje softvera i okruženje
+* **NFZ-4** - Sustav je namijenjen za rad na računalima sa instaliranim Windows 11 operacijskim sustavom
 
 ### 4.5 Sigurnost i privatnost
 * **NFZ-4** - 
