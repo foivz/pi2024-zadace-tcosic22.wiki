@@ -342,7 +342,7 @@ U narednim verzijama realizirati će se zahtjevi manjeg prioriteta:
 Nema identificiranih zahtjeva vezanih uz upotrebljivost softvera
 
 ### 4.3 Performanse softvera
-* **NFZ-3** - Sustav će moći istovremeno koristiti veći broj korisnika
+* **NFZ-3** - Sustav će moći istovremeno koristiti minimalno 15 korisnika
 
 ### 4.4 Izvođenje softvera i okruženje
 * **NFZ-4** - Sustav je namijenjen za rad na računalima sa instaliranim Windows 11 operacijskim sustavom
