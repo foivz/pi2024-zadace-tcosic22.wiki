@@ -92,8 +92,16 @@ Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
 [![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/beddbcf9-cfb3-4d31-98dd-d1ae9ca239c0)](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/beddbcf9-cfb3-4d31-98dd-d1ae9ca239c0)
+
+_Slika 1. Prijava u sustav_
+
 [![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/2145c4c4-7189-48d4-a8cf-d553ea9fdd7c)](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/2145c4c4-7189-48d4-a8cf-d553ea9fdd7c)
+
+_Slika 2. Početni ekran zaposlenika_
+
 [![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/b45457e8-b92d-479a-bfee-07e4be116ee1)](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/b45457e8-b92d-479a-bfee-07e4be116ee1)
+
+_Slika 3. Početni ekran studenta_
 
 Identifikator|FZ-2
 -|-
@@ -103,8 +111,13 @@ Način provjere|Prilikom izrade novog menija, zaposlenik ne smije unijeti isto j
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
-![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/48a16798-de6c-4a77-a120-de07b7459e45)
-![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/a0632379-6f4f-41df-b692-c676b9965b87)
+[![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/48a16798-de6c-4a77-a120-de07b7459e45)](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/48a16798-de6c-4a77-a120-de07b7459e45)
+
+_Slika 4. Kreiranje menija_
+
+[![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/a0632379-6f4f-41df-b692-c676b9965b87)](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/a0632379-6f4f-41df-b692-c676b9965b87)
+
+_Slika 5. Potvrda o uspješnosti kreiranja menija_
 
 Identifikator|FZ-3
 -|-
@@ -114,9 +127,17 @@ Način provjere|Pri kreiranju menija, potrebno je zadovoljiti sve 4 stavke menij
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
-![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/1e19bc23-2edc-4102-ad09-d26110705fe9)
-![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/0953d4dc-70a0-4f78-9b42-7a0bd913d18e)
-![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/6ce2e737-6d1f-4aa4-b985-8c976af20830)
+[![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/1e19bc23-2edc-4102-ad09-d26110705fe9)](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/1e19bc23-2edc-4102-ad09-d26110705fe9)
+
+_Slika 6. Prikaz menija koji se nalaze u dnevnom katalogu_
+
+[![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/0953d4dc-70a0-4f78-9b42-7a0bd913d18e)](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/0953d4dc-70a0-4f78-9b42-7a0bd913d18e)
+
+_Slika 7. Dodavanje menija u katalog_
+
+[![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/6ce2e737-6d1f-4aa4-b985-8c976af20830)](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/6ce2e737-6d1f-4aa4-b985-8c976af20830)
+
+_Slika 8. Ažurirani prikaz menija u dnevnom katalogu_
 
 Identifikator|FZ-4
 -|-
@@ -126,7 +147,9 @@ Način provjere|Odabirom jednog od menija, narudžba postaje validna i student �
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
-![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/16cab410-2568-427b-95cc-ffb640a832de)
+[![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/16cab410-2568-427b-95cc-ffb640a832de)](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/16cab410-2568-427b-95cc-ffb640a832de)
+
+_Slika 9. Izbor menija za naručivanje_
 
 Identifikator|FZ-5
 -|-
@@ -136,7 +159,9 @@ Način provjere|
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
-![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/873a4f82-28eb-4d7b-8ce7-539c0acf64ba)
+[![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/873a4f82-28eb-4d7b-8ce7-539c0acf64ba)](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/873a4f82-28eb-4d7b-8ce7-539c0acf64ba)
+
+_Slika 10. Prikaz statusa narudžbe_
 
 Identifikator|FZ-6
 -|-
@@ -146,8 +171,13 @@ Način provjere|
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
-![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/25b84dee-e9eb-46b8-8cdb-ed02c2df4ce4)
-![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/367cd674-9969-4598-9e81-db2e907819fe)
+[![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/25b84dee-e9eb-46b8-8cdb-ed02c2df4ce4)](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/25b84dee-e9eb-46b8-8cdb-ed02c2df4ce4)
+
+_Slika 11. Prikaz svih narudžbi i njihovih statusa_
+
+[![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/367cd674-9969-4598-9e81-db2e907819fe)](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/367cd674-9969-4598-9e81-db2e907819fe)
+
+_Slika 12. Ažurirani prikaz narudžbi nakon promjene statusa_
 
 Identifikator|FZ-7
 -|-
@@ -165,7 +195,9 @@ Način provjere|Ako se radi o narudžbi preko aplikacije, evidentirati se može 
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
-![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/6db19db7-1d7c-481b-aa53-616051a7242b)
+[![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/6db19db7-1d7c-481b-aa53-616051a7242b)](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/6db19db7-1d7c-481b-aa53-616051a7242b)
+
+_Slika 13. Odrađene narudžbe evidentirane u sustavu_
 
 Identifikator|FZ-9
 -|-
@@ -175,9 +207,17 @@ Način provjere|Student ne može predati recenziju do kad nije ispunio oba obave
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
-![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/9f2b692d-8b79-4ee0-be05-d7fdbdabaa51)
-![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/c67cdfef-ce1f-459e-b747-7fb6873bf08f)
-![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/5d77d5d1-2d18-4fb9-9ee8-1fa4cd5961c6)
+[![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/9f2b692d-8b79-4ee0-be05-d7fdbdabaa51)](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/9f2b692d-8b79-4ee0-be05-d7fdbdabaa51)
+
+_Slika 14. Popis narudžbi koje se mogu recenzirati_
+
+[![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/c67cdfef-ce1f-459e-b747-7fb6873bf08f)](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/c67cdfef-ce1f-459e-b747-7fb6873bf08f)
+
+_Slika 15. Potvrda o uspješnoj predaji recenzije_
+
+[![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/5d77d5d1-2d18-4fb9-9ee8-1fa4cd5961c6)](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/5d77d5d1-2d18-4fb9-9ee8-1fa4cd5961c6)
+
+_Slika 16. Ažurirani popis narudžbi nakon predane recenzije_
 
 Identifikator|FZ-10
 -|-
@@ -187,7 +227,9 @@ Način provjere|Studenti će dobiti bodove samo ako predaju do kraja ispunjenu r
 Prioritet [1-5]|2
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
-![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/34088c45-be6e-4946-a2ba-19a2c296bd72)
+[![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/34088c45-be6e-4946-a2ba-19a2c296bd72)](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/34088c45-be6e-4946-a2ba-19a2c296bd72)
+
+_Slika 17. Prikaz trenutnih bodova studenta_
 
 Identifikator|FZ-11
 -|-
@@ -197,9 +239,17 @@ Način provjere|Ako student pokuša unijeti veći broj bodova nego što posjeduj
 Prioritet [1-5]|2
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
-![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/9c2f1a47-ee1a-49aa-a087-516f1da7af1e)
-![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/fecb8322-d659-45a9-bb76-dc49b1d2d889)
-![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/fc656a85-45f4-486d-8e11-ecad7831bfcd)
+[![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/9c2f1a47-ee1a-49aa-a087-516f1da7af1e)](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/9c2f1a47-ee1a-49aa-a087-516f1da7af1e)
+
+_Slika 18. Unošenje broja bodova za kreiranje kupona_
+
+[![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/fecb8322-d659-45a9-bb76-dc49b1d2d889)](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/fecb8322-d659-45a9-bb76-dc49b1d2d889)
+
+_Slika 19. Potvrda o uspješnom kreiranju kupona_
+
+[![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/fc656a85-45f4-486d-8e11-ecad7831bfcd)](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/fc656a85-45f4-486d-8e11-ecad7831bfcd)
+
+_Slika 20. Prikaz trenutnih kupona koje student posjeduje_
 
 Identifikator|FZ-12
 -|-
@@ -209,8 +259,13 @@ Način provjere|Student smije iskoristiti samo 1 kupon po narudžbi. Pravilno ko
 Prioritet [1-5]|2
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
-![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/6421405b-4e54-4c32-a1d1-7e596cd94e0e)
-![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/04e28a45-d31f-4dac-b0f6-45c492e3ad82)
+[![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/6421405b-4e54-4c32-a1d1-7e596cd94e0e)](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/6421405b-4e54-4c32-a1d1-7e596cd94e0e)
+
+_Slika 21. Prikaz kupona koji se mogu iskoristiti za plaćanje_
+
+[![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/04e28a45-d31f-4dac-b0f6-45c492e3ad82)](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/04e28a45-d31f-4dac-b0f6-45c492e3ad82)
+
+_Slika 22. Potvrda o uspješnom korištenju kupona pri plaćanju_
 
 Identifikator|FZ-13
 -|-
@@ -220,8 +275,13 @@ Način provjere|Na popisu se moraju nalaziti samo ona jela koja su bila dodana u
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
-![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/1547b020-43ce-4a16-a7e4-dcbc315d8b1f)
-![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/d9f9b4fd-9ef8-4333-a64b-161f45adce17)
+[![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/1547b020-43ce-4a16-a7e4-dcbc315d8b1f)](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/1547b020-43ce-4a16-a7e4-dcbc315d8b1f)
+
+_Slika 23. Opcije za prikaz statističkih podataka_
+
+[![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/d9f9b4fd-9ef8-4333-a64b-161f45adce17)](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/d9f9b4fd-9ef8-4333-a64b-161f45adce17)
+
+_Slika 24. Prikaz jela rangiranih prema popularnosti na tjednoj bazi_
 
 Identifikator|FZ-14
 -|-
@@ -231,7 +291,9 @@ Način provjere|Na popisu se smiju nalaziti samo ona jela koja su već prethodno
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
-![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/f5ece835-3a0e-4f94-9d8f-c5149b11064e)
+[![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/f5ece835-3a0e-4f94-9d8f-c5149b11064e)](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/f5ece835-3a0e-4f94-9d8f-c5149b11064e)
+
+_Slika 25. Prikaz jela rangiranih prema vremenima pripreme_
 
 Identifikator|FZ-15
 -|-
@@ -241,7 +303,9 @@ Način provjere|Zbog toga što se statistički podaci o jelima automatski ažuri
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
-![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/4fe753e1-18d2-4dcc-b396-10f8dd6b04cf)
+[![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/4fe753e1-18d2-4dcc-b396-10f8dd6b04cf)](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/4fe753e1-18d2-4dcc-b396-10f8dd6b04cf)
+
+_Slika 26. Prikaz izvještaja za preuzimanje_
 
 ### 3.1 Dinamika realizacije zahtjeva
 U inicijalnoj verziji softvera biti će realizirani samo zahtjevi sa najvećim prioritetom. Oni glase:
@@ -282,6 +346,11 @@ Nema identificiranih zahtjeva vezanih uz upotrebljivost softvera
 
 ### 4.6 Ostalo
 Nema identificiranih ostalih nefunkcionalnih zahtjeva.
+
+## 5.SKICE ZASLONA
+Skice zaslona su prethodno prikazane u 3.poglavlju ispod svakog pojedinog zahtjeva na kojeg se odnose. 
+
+Link za prototip kreiran u alati Figma: [https://www.figma.com/proto/hj1eZOaZm1Et4d7JtQLKZ3/Untitled?type=design&node-id=1-2&t=Rqn8kYvVS5YXPQng-0&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=1%3A2](https://www.figma.com/proto/hj1eZOaZm1Et4d7JtQLKZ3/Untitled?type=design&node-id=1-2&t=Rqn8kYvVS5YXPQng-0&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=1%3A2)
 
 
 
