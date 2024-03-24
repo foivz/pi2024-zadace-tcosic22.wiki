@@ -46,7 +46,13 @@ _Tablica 2. Stavke potrebne za kreiranje dnevnog menija_
 3. Smjernice za pisanje zahtjeva
 
 ### 1.5 Struktura dokumenta
-(dodaj na kraju)
+U **poglavlju 2** definira se perspektiva proizvoda i uzimaju se u obzir osnovne funkcionalnosti koje će softver posjedovati. Promatraju se aspekti korisnika koji su povezani sa radom sustava, a uz to se iznose i potencijalna ograničenja. Postavljaju se pretpostavke o mogućim utjecajima na razvoj i daljnji rad softvera.
+
+U **poglavlju 3** detaljnije se opisuje svaki funkcionalni zahtjev kojeg softver mora zadovoljiti. To uključuje davanje šire definicije zahtjeva, načina na koji će se moći provjeriti ispravnost zahtjeva te postavljanje prioriteta zahtjeva. Svaki opis zahtjeva, za kojeg je to moguće, je popraćen pripadnom slikom zaslona.
+
+U **poglavlju 4** detaljnije se razmatraju nefunkcionalni zahtjevi sustava te se grupiraju prema određenim područjima korištenja kao što su dizajn, sigurnost, okruženje i dr.
+
+U **poglavlju 5** prikazuje se prototip sustava i način na koji su sve skice zaslona povezane u jednom konačno grafičko sučelje.
 
 ## 2. OPĆENITI OPIS
 ### 2.1 Perspektiva proizvoda
