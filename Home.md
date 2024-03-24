@@ -91,13 +91,20 @@ Način provjere|Ako se radi o studentu, trebaju biti unošeni ispravni podaci š
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
+![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/beddbcf9-cfb3-4d31-98dd-d1ae9ca239c0)
+![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/2145c4c4-7189-48d4-a8cf-d553ea9fdd7c)
+![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/b45457e8-b92d-479a-bfee-07e4be116ee1)
+
 Identifikator|FZ-2
 -|-
-Zahtjev|Sustav će omogućiti zaposlenicima unošenje novih stavki za katalog jela
-Obrazloženje|Kako bi zaposlenici mogli kreirati katalog jela za određen dan, potrebno im je omogućiti da unesu određena jela u sustav kako bi se kreirala baza jela koja mogu ući u dnevni katalog. Zaposlenik će moći na jednostavan način definirati naziv jela te ga svrstati u jednu od predviđenih kategorija koje uključuju: juhe, glavna jela, priloge i deserte. Kada se stavka kreira, ona će biti smještana zajedno sa ostalim stavkama s kojima dijeli kategoriju  kako bi se kasnije lakše mogla pronaći.
-Način provjere|Ako zaposlenik unese pogrešan naziv ili kategoriju jela, u bilo kojem trenutku može promijeniti podatke vezane uz to jelo. Svako novo jelo se može unositi samo jednom u sustav. Ako je jelo vidljivo unutar svoje kategorije, to znači da je uspješno proveden unos nove stavke menija.
+Zahtjev|Sustav će omogućiti zaposlenicima kreiranje menija
+Obrazloženje|Zaposlenicima je omogućeno kreiranje dnevnih menija kako bi ih mogli uvrstiti u dnevni katalog i kasnije pregledati statistiku vezanu uz pojedini meni. Meni se kreira na način da se za svaku stavku menija odabere jelo prikladne kategorije. Novokreirani meni će se zabilježiti u sustavu kako bi se mogao nastaviti koristiti veći broj puta.
+Način provjere|Prilikom izrade novog menija, zaposlenik ne smije unijeti isto jelo više puta te mora ispuniti sve kategorije jela. U slučaju neispravnog menija, neće ga moći kreirati i biti će mu javljena poruka pogreške. 
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
+
+![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/48a16798-de6c-4a77-a120-de07b7459e45)
+![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/a0632379-6f4f-41df-b692-c676b9965b87)
 
 Identifikator|FZ-3
 -|-
@@ -107,6 +114,10 @@ Način provjere|Pri kreiranju menija, potrebno je zadovoljiti sve 4 stavke menij
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
+![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/1e19bc23-2edc-4102-ad09-d26110705fe9)
+![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/0953d4dc-70a0-4f78-9b42-7a0bd913d18e)
+![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/6ce2e737-6d1f-4aa4-b985-8c976af20830)
+
 Identifikator|FZ-4
 -|-
 Zahtjev|Sustav će omogućiti studentima naručivanje jela _a la carte_ preko aplikacije
@@ -115,21 +126,28 @@ Način provjere|Odabirom jednog od menija, narudžba postaje validna i student �
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
+![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/16cab410-2568-427b-95cc-ffb640a832de)
+
 Identifikator|FZ-5
 -|-
 Zahtjev|Sustav će omogućiti studentima praćenje statusa narudžbe
 Obrazloženje|Kako bi studenti znali kada treba preuzeti narudžbu, biti će omogućeno praćenje statusa narudžbe, od potvrde, pa do same isporuke. Narudžba prolazi kroz četiri statusa koji se odnose na razinu njene završenosti. Studenti će moći uživo pratiti status narudžbe te će biti obaviješteni porukom u sustavu kada se promjeni status njihove narudžbe. Nakon što studenti preuzmu narudžbu, status narudžbe se više neće mijenjati i zatvorit će se prozor za praćenje narudžbe.
-Način provjere|Ukoliko je trenutni status narudžbe pogrešan, studenti će biti obavješteni o promjeni statusa od strane zaposlenika preko poruke u sustavu, slično kako bi i inače bili obavješteni o normalnoj promjeni statusa. Studenti će također biti obavješteni ako dođe do nekih neočekivanih smetnji tijekom pripreme narudžbe i potencijalnog kašnjenja njene isporuke.
+Način provjere|
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
+
+![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/873a4f82-28eb-4d7b-8ce7-539c0acf64ba)
 
 Identifikator|FZ-6
 -|-
 Zahtjev|Sustav će omogućiti zaposlenicima da promjene status narudžbe
 Obrazloženje|Zbog toga što promjena statusa narudžbe neće biti automatska, potrebno je omogućiti zaposlenicima da imaju uvid nad pristiglim narudžbama te im mijenjaju statuse po potrebi. Narudžba će netom nakon što ju student potvrdi biti automatski stavljena u status _"Narudžba zadana"_. Kada zahtjev za narudžbu stigne do zaposlenika, on će je moći potvrditi tako što će status narudžbe promijeniti u _"U obradi"_. Kada je narudžba spremna, zaposlenik sa svoje strane aplikacije potvrđuje završenost narudžbe i status se mijenja u _"Jelo pripremljeno"_. Nakon što student preuzme i plati narudžbu, status postaje _"Posluženo"_ i narudžba se može evidentirati.
-Način provjere| U slučaju da zaposlenik odabere krivi status, postoji mogućnost promjene statusa na ispravnu verziju pri čemu će o promjeni biti obaviješten i sam student.
+Način provjere|
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
+
+![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/25b84dee-e9eb-46b8-8cdb-ed02c2df4ce4)
+![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/367cd674-9969-4598-9e81-db2e907819fe)
 
 Identifikator|FZ-7
 -|-
@@ -147,6 +165,8 @@ Način provjere|Ako se radi o narudžbi preko aplikacije, evidentirati se može 
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
+![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/6db19db7-1d7c-481b-aa53-616051a7242b)
+
 Identifikator|FZ-9
 -|-
 Zahtjev|Sustav će omogućiti recenziranje narudžbe od strane studenata
@@ -154,6 +174,10 @@ Obrazloženje|U svrhu prikupljanja podataka o poželjnosti određenih menija sa 
 Način provjere|Student ne može predati recenziju do kad nije ispunio oba obavezna dijela tj. dao ocjenu za okus i količinu. Ako je narudžba starija od 24 sata, ona se neće prikazivati studentu kao moguća za recenziranje. Također je potrebno da narudžba za recenziranje bude dostupna samo studentu koju je za nju vezan brojem na X-ici, u protivnom se neće moći pristupiti recenziji narudžbe. Nakon što student preda recenziju, ocijenjena narudžba se miče sa popisa kako ju student ne bi mogao recenzirati više puta.
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
+
+![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/9f2b692d-8b79-4ee0-be05-d7fdbdabaa51)
+![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/c67cdfef-ce1f-459e-b747-7fb6873bf08f)
+![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/5d77d5d1-2d18-4fb9-9ee8-1fa4cd5961c6)
 
 Identifikator|FZ-10
 -|-
@@ -163,6 +187,8 @@ Način provjere|Studenti će dobiti bodove samo ako predaju do kraja ispunjenu r
 Prioritet [1-5]|2
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
+![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/34088c45-be6e-4946-a2ba-19a2c296bd72)
+
 Identifikator|FZ-11
 -|-
 Zahtjev|Sustav će omogućiti pretvaranje dodijeljenih bodova u kupone za popust
@@ -170,6 +196,10 @@ Obrazloženje|Studenti u bilo kojem trenutku mogu pratiti stanje njihovih dodatn
 Način provjere|Ako student pokuša unijeti veći broj bodova nego što posjeduje, sustav će javiti da nije moguće kreirati kupon. S druge strane ako student iskoristi prikladan broj bodova i uspješno kreira kupon, o tome će biti obaviješten porukom i kupon će biti vidljiv na ekranu.
 Prioritet [1-5]|2
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
+
+![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/9c2f1a47-ee1a-49aa-a087-516f1da7af1e)
+![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/fecb8322-d659-45a9-bb76-dc49b1d2d889)
+![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/fc656a85-45f4-486d-8e11-ecad7831bfcd)
 
 Identifikator|FZ-12
 -|-
@@ -179,6 +209,9 @@ Način provjere|Student smije iskoristiti samo 1 kupon po narudžbi. Pravilno ko
 Prioritet [1-5]|2
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
+![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/6421405b-4e54-4c32-a1d1-7e596cd94e0e)
+![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/04e28a45-d31f-4dac-b0f6-45c492e3ad82)
+
 Identifikator|FZ-13
 -|-
 Zahtjev|Sustav će omogućiti prikaz popularnosti jela za određen dan, tjedan ili mjesec
@@ -186,6 +219,9 @@ Obrazloženje|U svrhu kreiranja izvještaja o popularnosti jela, zaposlenicima �
 Način provjere|Na popisu se moraju nalaziti samo ona jela koja su bila dodana u dnevni katalog unutar odabranog vremenskog perioda.
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
+
+![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/1547b020-43ce-4a16-a7e4-dcbc315d8b1f)
+![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/d9f9b4fd-9ef8-4333-a64b-161f45adce17)
 
 Identifikator|FZ-14
 -|-
@@ -195,6 +231,8 @@ Način provjere|Na popisu se smiju nalaziti samo ona jela koja su već prethodno
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
+![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/f5ece835-3a0e-4f94-9d8f-c5149b11064e)
+
 Identifikator|FZ-15
 -|-
 Zahtjev|Sustav će omogućiti preuzimanje izvještaja o jelima za određen dan, tjedan ili mjesec
@@ -203,10 +241,12 @@ Način provjere|Zbog toga što se statistički podaci o jelima automatski ažuri
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
+![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/4fe753e1-18d2-4dcc-b396-10f8dd6b04cf)
+
 ### 3.1 Dinamika realizacije zahtjeva
 U inicijalnoj verziji softvera biti će realizirani samo zahtjevi sa najvećim prioritetom. Oni glase:
 * **FZ-1** - Sustav će omogućiti pristup samo autentificiranim korisnicima
-* **FZ-2** - Sustav će omogućiti zaposlenicima unošenje novih stavki za katalog jela
+* **FZ-2** - Sustav će omogućiti zaposlenicima kreiranje menija
 * **FZ-3** - Sustav će omogućiti zaposlenicima definiranje dnevnog kataloga
 * **FZ-4** - Sustav će omogućiti studentima naručivanje jela _a la carte_ preko aplikacije
 * **FZ-5** - Sustav će omogućiti studentima praćenje statusa narudžbe
@@ -238,10 +278,10 @@ Nema identificiranih zahtjeva vezanih uz upotrebljivost softvera
 * **NFZ-4** - Sustav je namijenjen za rad na računalima sa instaliranim Windows 11 operacijskim sustavom
 
 ### 4.5 Sigurnost i privatnost
-* **NFZ-4** - 
+* **NFZ-5** - Sustav će upotrebljavati podatke o studentima u skladu sa odredbama GDPR-a
 
 ### 4.6 Ostalo
-Nema identificiranih ostalih nefunkcionalnih zahtjeva
+Nema identificiranih ostalih nefunkcionalnih zahtjeva.
 
 
 
