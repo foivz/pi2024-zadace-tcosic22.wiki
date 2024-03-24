@@ -91,9 +91,9 @@ Način provjere|Ako se radi o studentu, trebaju biti unošeni ispravni podaci š
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
-![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/beddbcf9-cfb3-4d31-98dd-d1ae9ca239c0)
-![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/2145c4c4-7189-48d4-a8cf-d553ea9fdd7c)
-![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/b45457e8-b92d-479a-bfee-07e4be116ee1)
+[![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/beddbcf9-cfb3-4d31-98dd-d1ae9ca239c0)](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/beddbcf9-cfb3-4d31-98dd-d1ae9ca239c0)
+[![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/2145c4c4-7189-48d4-a8cf-d553ea9fdd7c)](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/2145c4c4-7189-48d4-a8cf-d553ea9fdd7c)
+[![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/b45457e8-b92d-479a-bfee-07e4be116ee1)](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/b45457e8-b92d-479a-bfee-07e4be116ee1)
 
 Identifikator|FZ-2
 -|-
