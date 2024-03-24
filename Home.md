@@ -352,6 +352,11 @@ Skice zaslona su prethodno prikazane u 3.poglavlju ispod svakog pojedinog zahtje
 
 Link za prototip kreiran u alati Figma: [https://www.figma.com/proto/hj1eZOaZm1Et4d7JtQLKZ3/Untitled?type=design&node-id=1-2&t=Rqn8kYvVS5YXPQng-0&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=1%3A2](https://www.figma.com/proto/hj1eZOaZm1Et4d7JtQLKZ3/Untitled?type=design&node-id=1-2&t=Rqn8kYvVS5YXPQng-0&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=1%3A2)
 
+[![image](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/c9bc3fdf-5533-4614-919d-b9ac7a3d9d27)](https://github.com/foivz/pi2024-zadace-tcosic22/assets/162181758/c9bc3fdf-5533-4614-919d-b9ac7a3d9d27)
+
+_Slika 27. Povezanost skica zaslona u Figmi_
+
+
 
 
 
