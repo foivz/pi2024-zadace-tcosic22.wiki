@@ -161,7 +161,7 @@ Identifikator|FZ-5
 -|-
 Zahtjev|Sustav će omogućiti studentima praćenje statusa narudžbe
 Obrazloženje|Kako bi studenti znali kada treba preuzeti narudžbu, biti će omogućeno praćenje statusa narudžbe, od potvrde, pa do same isporuke. Narudžba prolazi kroz četiri statusa koji se odnose na razinu njene završenosti. Studenti će moći uživo pratiti status narudžbe te će biti obaviješteni porukom u sustavu kada se promjeni status njihove narudžbe. Nakon što studenti preuzmu narudžbu, status narudžbe se više neće mijenjati i zatvorit će se prozor za praćenje narudžbe.
-Način provjere|
+Način provjere|Ako trenutni status narudžbe odgovora onom zabilježenom u pregledu trenutnih narudžbi, tada funkcija radi ispravno.
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
@@ -173,7 +173,7 @@ Identifikator|FZ-6
 -|-
 Zahtjev|Sustav će omogućiti zaposlenicima da promjene status narudžbe
 Obrazloženje|Zbog toga što promjena statusa narudžbe neće biti automatska, potrebno je omogućiti zaposlenicima da imaju uvid nad pristiglim narudžbama te im mijenjaju statuse po potrebi. Narudžba će netom nakon što ju student potvrdi biti automatski stavljena u status _"Narudžba zadana"_. Kada zahtjev za narudžbu stigne do zaposlenika, on će je moći potvrditi tako što će status narudžbe promijeniti u _"U obradi"_. Kada je narudžba spremna, zaposlenik sa svoje strane aplikacije potvrđuje završenost narudžbe i status se mijenja u _"Jelo pripremljeno"_. Nakon što student preuzme i plati narudžbu, status postaje _"Posluženo"_ i narudžba se može evidentirati.
-Način provjere|
+Način provjere|Jednom kada zaposlenik promjeni status narudžbe više ga neće moći vratiti na prethodni status pa je zbog toga potrebno pripaziti pri mijenjanju statusa narudžbe.
 Prioritet [1-5]|1
 Izvor|Nastavnici na kolegiju Programsko inženjerstvo
 
