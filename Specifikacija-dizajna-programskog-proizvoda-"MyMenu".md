@@ -2,4 +2,6 @@
 * **Kolegij**: Programsko inženjerstvo
 * **Akademska godina**: 2023./2024.
 * **Autor**: Tomislav Ćosić
-* **Datum**: 21.3.2024
+* **Datum**: 20.4.2024
+
+##2.1 Opis slučajeva korištenja
