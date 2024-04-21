@@ -13,6 +13,8 @@ Zaposlenik može izvršiti slučaj "Evidentiranje narudžbe" (FZ-8) čime omogu�
 
 [![image](https://github.com/foivz/pi2024-zadace-tcosic22/blob/master/Documentation/MyMenu.jpg)](https://github.com/foivz/pi2024-zadace-tcosic22/blob/master/Documentation/MyMenu.jpg)
 
+_Slika 1. Dijagram slučajeva korištenja za "My Menu"_
+
 ## 2.2 Specifikacija slučaja korištenja 1
 ## 2.3 Specifikacija slučaja korištenja 2
 ## 2.4 Kompletan dijagram klasa
