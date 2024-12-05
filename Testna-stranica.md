@@ -1,4 +1,11 @@
 FZ-6
+Identifikator|FZ-1
+-|-
+Zahtjev|Sustav će omogućiti 
+Obrazloženje|
+Prioritet [1-5]|1
+Izvor|Projektna dokumentacija
+
 Naziv|Opis
 -|-
 Naziv|Evidencija rezultata partija
